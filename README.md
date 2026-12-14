@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="Anvesha Kumari - Software Developer"/>
+  <img src="banner.png.png" width="100%" alt="Anvesha Kumari - Software Developer"/>
 </p>
 
 # 💫 About Me:
