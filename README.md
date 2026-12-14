@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Anvesha Kumari - Software Developer"/>
+</p>
+
 # 💫 About Me:
 I'm a CSE (AI & ML) undergraduate passionate about software development, AI and emerging technologies. I enjoy building practical projects, learning new technologies and contributing to open source.
 
